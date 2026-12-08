@@ -6,6 +6,7 @@ description: >
   Aims to harden agentic page visits information extraction.
 ---
 
+TODO; work this out further and wire code
 # Conveying the same information to agents as we do human readers
 1. What does the page tell humans both explicitly and implicitly with visual cues?
 2. Create a list of sampling questions based on the html with correct answers, cover some edge cases.
