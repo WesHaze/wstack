@@ -1,0 +1,17 @@
+# Optional OpenAI Codex sidecar metadata (delete if unused)
+interface:
+  display_name: "Skill Name"
+  short_description: "Concise summary shown in UI"
+  default_prompt: "Use $skill-name to <accomplish the task>."
+  # icon_small: "./assets/icon-small.svg"
+  # icon_large: "./assets/icon-large.png"
+  # brand_color: "#000000"
+
+# policy:
+#   allow_implicit_invocation: true # Set false to require explicit $skill-name invocation
+
+# dependencies:
+#   tools:
+#     - type: "mcp"
+#       value: "<mcp-server-name>"
+#       description: "MCP server required by this skill"
