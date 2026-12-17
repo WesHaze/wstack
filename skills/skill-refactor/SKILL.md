@@ -19,8 +19,7 @@ description: >
 - Write in literal.
 - Leave credentials, environment variables, flags, paths, and output formats to the scripts: their defaults, error messages, and `--help`.
 - Mention only the script and its arguments, not how to run it.
-- Don't be open to interpretation or an information source.
-- A skill should be nearly deterministic.
+- Cover happy flow scenarios.
 
 ## Review and improve
 Refactor losslessly against the original skill: review text and scripts together, improve, and loop until there are no more findings. Elicit the user before continuing every third iteration.
@@ -34,6 +33,7 @@ For the SKILL.md and other markdown files:
 6. Does the skill contain knowledge or information that should instead be self-evident, or have only its result present in instruction form? Make it self-evident through naming, structure, or scripts (omitting what context already makes obvious), or state only the resulting instruction.
 7. Do steps describe sequencing, setup, or configuration a script could do? Move it into a control flow script and replace the steps with its call.
 8. Was anything non-self-evident from the original skill (including merged or deleted files) lost rather than moved into a script or kept as an instruction? Restore it.
+9. Are the instructions determenistic?
 
 For the scripts:
 1. Is logic contained that should be exposed independently for flexible usage?
