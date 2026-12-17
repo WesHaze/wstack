@@ -1,5 +1,5 @@
 ---
-name: blend-modularize
+name: modularize
 description: Turn repeated Blender parts into linked mesh instances (Alt+D), extract reusable assemblies from combined meshes, and rebuild segmented arches, rings or trim as continuous mesh profiles. Use for shared editing, architectural reuse and seam removal.
 ---
 

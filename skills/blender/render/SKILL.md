@@ -1,5 +1,5 @@
 ---
-name: blend-render
+name: render
 description: Render Blender cameras at scene quality, resume checked batches and publish verified Dutch galleries with optional artwork and detail views.
 ---
 

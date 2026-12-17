@@ -1,5 +1,5 @@
 ---
-name: blend-to-3mf
+name: to-3mf
 description: Prepare scaled 3MF assemblies from static Blender meshes, verify geometry and diagnose slicer compatibility.
 ---
 

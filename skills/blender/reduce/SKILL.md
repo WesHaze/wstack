@@ -1,5 +1,5 @@
 ---
-name: blend-reduce
+name: reduce
 description: Reduce duplicate Blender geometry and planar terrain, then verify the saved mesh against its source.
 ---
 

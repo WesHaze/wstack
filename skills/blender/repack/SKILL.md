@@ -1,5 +1,5 @@
 ---
-name: blend-repack
+name: repack
 description: Recompress editable Blender files with Zstandard and verify byte-identical decompressed contents.
 ---
 

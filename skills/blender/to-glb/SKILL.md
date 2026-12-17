@@ -1,5 +1,5 @@
 ---
-name: blend-to-glb
+name: to-glb
 description: Export static Blender scenes for web viewers and verify GLB geometry, shared meshes and gzip delivery.
 ---
 
