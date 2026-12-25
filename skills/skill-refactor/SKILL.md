@@ -40,3 +40,4 @@ For the scripts:
 2. Is wiring done through text instead of a higher-level control flow script?
 3. Do names indicate usage?
 4. Do defaults, error messages, and `--help` expose every credential, environment variable, flag, path, and output format omitted from markdown?
+

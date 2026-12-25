@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Comparison"
+  short_description: "Compare matched gameplay and Blender video captures"
+  default_prompt: "Use $motion-comparison to capture and compare two takes from the same revealing angle."
