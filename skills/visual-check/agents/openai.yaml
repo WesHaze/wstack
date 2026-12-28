@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual Check"
+  short_description: "Establish a baseline and verify visual changes"
+  default_prompt: "Use $visual-check to establish a baseline before editing and verify the result under matched conditions."
